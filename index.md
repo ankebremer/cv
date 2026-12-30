@@ -84,8 +84,8 @@ A wrap platform to manage wealth with a focus on pension products.
 
 ## Personal
 * Languages: German (Native), English (Full professional proficiency), British Sign Language (SCQF level 3)
-* Mentored a student in the [Career Ready](https://careerready.org.uk/) program 2022/2023
 * Coaching at [Codebar](https://codebar.io/) events on a regular basis
 * Crochet - pattern design and teaching
+* Learning to play the harp
 <!-- ### Footer
 Last updated: January 2025 -->
