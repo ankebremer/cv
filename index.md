@@ -6,12 +6,32 @@ I love learning and believe in continuous improvement, especially in regard to c
 I would love to build software systems that aid communities and positively impact the world we live in.
 
 ## Skills
-Java, SQL (Oracle and Postgres), Spring, AWS CloudFormation, AWS Lambda, AWS S3, AWS CDK, AWS SQS, DynamoDB, GraphQL, Docker, Git, Agile methodologies, Stakeholder management, Mentoring and Coaching
+Java, SQL (Oracle and Postgres), Spring, AWS CloudFormation, AWS Lambda, AWS S3, AWS CDK, AWS SQS, Amazon DynamoDB, MongoDB, Javascript, React, GraphQL, Docker, Git, Agile methodologies, Stakeholder management, Mentoring and Coaching, Claude Code
 
 ## Experience
 
 ### Senior Software Developer (SEO)
-[Registers of Scotland](https://www.ros.gov.uk/) _(Mar 2026 - ongoing)_ <br>
+[Registers of Scotland](https://www.ros.gov.uk/) _(Mar 2026 - present)_ <br>
+Non-ministerial Scottish Government department that maintains public registers for land, property, and legal documents in Scotland.
+
+* Springboot 4 upgrade across 19 services
+* Participated in AI Frontier readiness initiatives to improve code quality and security
+* Added new functionality to customer-facing services (frontend and backend)
+* Addressed customer support queries related to Team's services
+* Co-organised an internal IT conference day
+* Ad-hoc reports (Postgres, MongoDB)
+* Mentoring
+* Technologies used: Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
+
+### Backend developer (Volunteering position, part-time)
+[The Climate App](https://www.theclimateapp.earth/) _(March 2025 - present)_
+Duolingo meets Strava for saving the planet
+
+* Development of new features
+* Maintenance and improvement of existing code
+* Address tech debt
+* Set up and improve monitoring solutions (Grafana, HetrixTools)
+* Technologies used: Java, Spring, Gradle, Spock, SQL (Postgres), Docker, Apidog, Gitlab
 
 ### Lead Software Developer
 [Nucleus Financial](https://www.nucleusfinancial.com/) _(Jan 2022 - July 2024)_ <br>
