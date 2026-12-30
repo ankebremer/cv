@@ -21,7 +21,7 @@ Non-ministerial Scottish Government department that maintains public registers f
 * Co-organised an internal IT conference day
 * Ad-hoc reports (Postgres, MongoDB)
 * Mentoring
-* Technologies used: Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
+* _Technologies used:_ Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
 
 ### Backend developer (Volunteering position, part-time)
 [The Climate App](https://www.theclimateapp.earth/) _(March 2025 - present)_ <br>
@@ -31,7 +31,7 @@ Duolingo meets Strava for saving the planet.
 * Maintenance and improvement of existing code
 * Addressed tech debt
 * Set up and improve monitoring solutions (Grafana, HetrixTools)
-* Technologies used: Java, Spring, Gradle, Spock, SQL (Postgres), Docker, Apidog, Gitlab
+* _Technologies used:_ Java, Spring, Gradle, Spock, SQL (Postgres), Docker, Apidog, Gitlab
 
 ### Lead Software Developer
 [Nucleus Financial](https://www.nucleusfinancial.com/) _(Jan 2022 - July 2024)_ <br>
