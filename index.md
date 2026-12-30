@@ -24,12 +24,12 @@ Non-ministerial Scottish Government department that maintains public registers f
 * Technologies used: Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
 
 ### Backend developer (Volunteering position, part-time)
-[The Climate App](https://www.theclimateapp.earth/) _(March 2025 - present)_
-Duolingo meets Strava for saving the planet
+[The Climate App](https://www.theclimateapp.earth/) _(March 2025 - present)_ <br>
+Duolingo meets Strava for saving the planet.
 
 * Development of new features
 * Maintenance and improvement of existing code
-* Address tech debt
+* Addressed tech debt
 * Set up and improve monitoring solutions (Grafana, HetrixTools)
 * Technologies used: Java, Spring, Gradle, Spock, SQL (Postgres), Docker, Apidog, Gitlab
 
