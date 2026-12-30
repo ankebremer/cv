@@ -17,7 +17,7 @@ Non-ministerial Scottish Government department that maintains public registers f
 * Springboot 4 upgrade across 19 services
 * Participated in AI Frontier readiness initiatives to improve code quality and security
 * Added new functionality to customer-facing services (frontend and backend)
-* Incident response and customer support related to the Team's services
+* Incident response and resolution, including customer support for the team's services
 * Co-organised an internal IT conference day
 * Ad-hoc reports (Postgres, MongoDB)
 * Mentoring
