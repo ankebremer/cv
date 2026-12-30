@@ -76,7 +76,7 @@ A wrap platform to manage wealth with a focus on pension products.
 [Nucleus Financial](https://www.nucleusfinancial.com/) _(April 2015 - April 2017)_ <br>
 
 * Participated in agile ceremonies, code reviews, planning meetings, refinements and regular software releases
-* Designed and implemented a scheduled mechanism to obtain and store historic data and daily updates of MSCI benchmark data to generate benchmark overlays. The design provided an easy way to import data from other benchmark providers into the same schema.
+* Designed and implemented a scheduled mechanism to obtain and store historic data and daily updates of MSCI benchmark data to generate benchmark overlays. The design provided an easy way to import data from various benchmark providers into the same schema.
 * Designed and implemented a solution to produce monthly and quarterly reports for PEP and AML sanction checks in cooperation with Business Analysts and the Financial Crime team.
 * Implemented an automated solution for the calculation of tax estimates for Onshore bond accounts. I transformed a manual, time-consuming, spreadsheet-driven calculation from a daily 4 hour long process into a fast and reliable calculation that generated the report in under 3 minutes.
 * _Technologies used:_ Java, SQL (Oracle and Postgres), Spring, Querydsl
