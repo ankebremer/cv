@@ -22,7 +22,7 @@ Non-ministerial Scottish Government department that maintains public registers f
 * Mentoring
 * _Technologies used:_ Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
 
-### Backend developer (Volunteering position, part-time)
+### Co-Lead Backend Developer (Volunteering position, part-time)
 [The Climate App](https://www.theclimateapp.earth/) _(March 2025 - present)_ <br>
 Duolingo meets Strava for saving the planet.
 
