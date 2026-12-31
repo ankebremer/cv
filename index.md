@@ -28,8 +28,7 @@ Non-ministerial Scottish Government department that maintains public registers f
 Duolingo meets Strava for saving the planet.
 
 * Development of new features
-* Maintenance and improvement of existing code
-* Addressed tech debt
+* Maintenance and improvement of existing code, address tech debt
 * Set up and improve monitoring solutions (Grafana, HetrixTools)
 * _Technologies used:_ Java, Spring, Gradle, Spock, SQL (Postgres), Docker, Apidog, Gitlab
 
@@ -56,7 +55,7 @@ A wrap platform to manage wealth with a focus on pension products.
 * Co-implemented GraphQL API
 * Mentored junior team members
 * Participated in and led agile ceremonies
-* _Technologies used:_ Java, SQL (Oracle and Postgres), GraphQL, AWS CloudFormation, AWS Lambda, AWS S3, Docker
+* _Technologies used:_ Java, Spring, SQL (Oracle and Postgres), GraphQL, AWS CloudFormation, AWS Lambda, AWS S3, Docker
 
 
 ### Software Developer
@@ -69,17 +68,13 @@ A wrap platform to manage wealth with a focus on pension products.
 * SQL performance tuning of platform reports
 * Contributed to the webapp frontend with bug fixes and development 
 * Mentored junior team members
-* _Technologies used:_ Java, SQL (Oracle and Postgres), Spring, Querydsl, GraphQL, Docker, React
+* _Technologies used:_ Java, Spring, SQL (Oracle and Postgres), Querydsl, GraphQL, Docker, React
 
 
 ### Junior Software Developer
 [Nucleus Financial](https://www.nucleusfinancial.com/) _(April 2015 - April 2017)_ <br>
 
-* Participated in agile ceremonies, code reviews, planning meetings, refinements and regular software releases
-* Designed and implemented a scheduled mechanism to obtain and store historic data and daily updates of MSCI benchmark data to generate benchmark overlays. The design provided an easy way to import data from various benchmark providers into the same schema.
-* Designed and implemented a solution to produce monthly and quarterly reports for PEP and AML sanction checks in cooperation with Business Analysts and the Financial Crime team.
-* Implemented an automated solution for the calculation of tax estimates for Onshore bond accounts. I transformed a manual, time-consuming, spreadsheet-driven calculation from a daily 4 hour long process into a fast and reliable calculation that generated the report in under 3 minutes.
-* _Technologies used:_ Java, SQL (Oracle and Postgres), Spring, Querydsl
+* _Technologies used:_ Java, Spring, SQL (Oracle and Postgres), Querydsl
 
 
 ## Personal
