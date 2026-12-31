@@ -60,7 +60,7 @@ A wrap platform to manage wealth with a focus on pension products.
 ### Software Developer
 [Nucleus Financial](https://www.nucleusfinancial.com/) _(April 2017 - May 2021)_ <br>
 
-* Reduced the runtime of an algorithm calculating and backfilling historic tax estimates from several days to 3 hours.
+* Reduced the runtime of calculating and backfilling historic tax estimates from several days to 3 hours.
 * Co-developed a daily report to support advisers in being compliant with MiFID II regulations
 * Supported a DB upgrade which involved extensive testing and analysis across all our internal applications and a partial re-write of a number of platform reports due to schema changes.
 * Participated in the development of a Hypermedia RESTful API
