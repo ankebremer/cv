@@ -19,7 +19,6 @@ Non-ministerial Scottish Government department that maintains public registers f
 * Added new functionality to customer-facing services (frontend and backend)
 * Incident response and resolution, including customer support for the team's services
 * Co-organised an internal IT conference day
-* Ad-hoc reports (Postgres, MongoDB)
 * Mentoring
 * _Technologies used:_ Java, Spring, Gradle, Javascript, React, SQL (Postgres), MongoDB, Docker, Gitlab, Claude Code
 
